@@ -67,6 +67,7 @@
     "axios": "^1.20.0",
     "postcss": "^8.5.25",
     "uuid": "$uuid",
-    "@babel/runtime": "^7.26.10"
+    "@babel/runtime": "^7.26.10",
+    "websocket-driver": "^0.8.3"
   }
 }
